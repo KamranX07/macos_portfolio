@@ -81,21 +81,21 @@ const blogPosts = [
         title:
             "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
         image: "/images/blog1.png",
-        link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+        link: "https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html",
     },
     {
         id: 2,
         date: "Aug 28, 2025",
         title: "The Ultimate Guide to Mastering Three.js for 3D Development",
         image: "/images/blog2.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+        link: "https://threejs.org/manual/#en/fundamentals",
     },
     {
         id: 3,
         date: "Aug 15, 2025",
         title: "The Ultimate Guide to Mastering GSAP Animations",
         image: "/images/blog3.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+        link: "https://gsap.com/docs/v3/",
     },
 ];
 
@@ -138,7 +138,7 @@ const socials = [
         id: 2,
         text: "Facebook",
         icon: "/icons/facebook.svg",
-        bg: "#4267B2",
+        bg: "#1877F2",
         link: "https://www.facebook.com/kamran.akhter.1466/",
     },
     {
@@ -188,19 +188,15 @@ const photosLinks = [
 const gallery = [
     {
         id: 1,
-        img: "/images/gal1.png",
-    },
-    {
-        id: 2,
-        img: "/images/gal2.png",
+        img: "/images/conference1.jpg",
     },
     {
         id: 3,
-        img: "/images/gal3.png",
+        img: "/images/brothers.jpg",
     },
     {
         id: 4,
-        img: "/images/gal4.png",
+        img: "/images/arcadia2.jpg",
     },
 ];
 
@@ -229,7 +225,7 @@ const WORK_LOCATION = {
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-5", // icon position inside Finder
-            windowPosition: "top-[5vh] left-5", // optional: Finder window position
+            windowPosition: "top-[5vh] left-4", // optional: Finder window position
             children: [
                 {
                     id: 1,
@@ -263,15 +259,6 @@ const WORK_LOCATION = {
                     position: "top-52 right-80",
                     imageUrl: "/images/project-1.png",
                 },
-                {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
-                    kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 right-20",
-                },
             ],
         },
 
@@ -281,8 +268,8 @@ const WORK_LOCATION = {
             name: "AI Resume Analyzer",
             icon: "/images/folder.png",
             kind: "folder",
-            position: "top-52 right-80",
-            windowPosition: "top-[20vh] left-7",
+            position: "top-52 left-5",
+            windowPosition: "top-[22vh] left-8",
             children: [
                 {
                     id: 1,
@@ -316,67 +303,93 @@ const WORK_LOCATION = {
                     position: "top-52 left-80",
                     imageUrl: "/images/project-2.png",
                 },
-                {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
-                    kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 left-5",
-                },
             ],
         },
 
         // ▶ Project 3
         {
             id: 7,
-            name: "Food Delivery App",
+            name: "Dev Event App",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-80",
-            windowPosition: "top-[33vh] left-7",
+            windowPosition: "top-[36vh] left-12",
             children: [
                 {
                     id: 1,
-                    name: "Food Delivery App Project.txt",
+                    name: "Dev Event App Project.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
                     description: [
-                        "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-                        "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-                        "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-                        "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+                        "Event Platform built to manage and showcase events seamlessly.",
+                        "It features a dynamic home page displaying upcoming events, robust API routes for CRUD operations,",
+                        "Cloudinary-powered image uploads, detailed event pages with registration and similar event suggestions.",
+                        "And integrated analytics to track user engagement and optimize performance.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "food-delivery-app.com",
+                    name: "dev-event-app.com",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+                    href: "https://devcodecon.netlify.app/",
                     position: "top-10 right-20",
                 },
                 {
                     id: 4,
-                    name: "food-delivery-app.png",
+                    name: "dev-event-app.png",
                     icon: "/images/image.png",
                     kind: "file",
                     fileType: "img",
                     position: "top-52 right-80",
                     imageUrl: "/images/project-3.png",
                 },
+            ],
+        },
+
+        // ▶ Project 4
+        {
+            id: 8,
+            name: "MacBook App",
+            icon: "/images/folder.png",
+            kind: "folder",
+            position: "top-10 left-40",
+            windowPosition: "top-[50vh] left-12",
+            children: [
                 {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
+                    id: 1,
+                    name: "MacBook App.txt",
+                    icon: "/images/txt.png",
                     kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 right-20",
+                    fileType: "txt",
+                    position: "top-5 left-10",
+                    description: [
+                        "The MacBook Pro is an Apple-style website with immersive 3D product scenes with realistic lighting, scroll-triggered animations, masking effects and smooth animations.",
+                        "Instead of a simple online store, it delivers an immersive experience with bold visuals, interactive product displays, and smooth navigation.",
+                        "It showcase MacBook Pro in 3D environments for maximum visual impact, immersive interactions with 3D MacBook model",
+                        "It's built with React, Three.js, GSAP and Tailwind, ensuring fast performance, responsive design, and a clean, premium look.",
+                    ],
+                },
+                {
+                    id: 2,
+                    name: "macbook.com",
+                    icon: "/images/safari.png",
+                    kind: "file",
+                    fileType: "url",
+                    href: "https://macbook3ds.netlify.app",
+                    position: "top-10 right-20",
+                },
+                {
+                    id: 4,
+                    name: "macbook.png",
+                    icon: "/images/image.png",
+                    kind: "file",
+                    fileType: "img",
+                    position: "top-52 right-80",
+                    imageUrl: "/images/project-4.png",
                 },
             ],
         },
@@ -397,7 +410,7 @@ const ABOUT_LOCATION = {
             kind: "file",
             fileType: "img",
             position: "top-10 left-5",
-            imageUrl: "/images/adrian.jpg",
+            imageUrl: "/images/kamran.jpg",
         },
         {
             id: 2,
@@ -406,16 +419,16 @@ const ABOUT_LOCATION = {
             kind: "file",
             fileType: "img",
             position: "top-28 right-72",
-            imageUrl: "/images/adrian-2.jpg",
+            imageUrl: "/images/kamran-2.jpg",
         },
         {
             id: 3,
-            name: "conference-me.png",
+            name: "standing-me.png",
             icon: "/images/image.png",
             kind: "file",
             fileType: "img",
             position: "top-52 left-80",
-            imageUrl: "/images/adrian-3.jpeg",
+            imageUrl: "/images/kamran-3.jpg",
         },
         {
             id: 4,
@@ -425,12 +438,12 @@ const ABOUT_LOCATION = {
             fileType: "txt",
             position: "top-60 left-5",
             subtitle: "Meet the Developer Behind the Code",
-            image: "/images/adrian.jpg",
+            image: "/images/kamran.jpg",
             description: [
-                "Hey! I’m Adrian 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
+                "Hey! I’m Kamran 👋, a web developer skilled in building end-to-end web applications.",
                 "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
-                "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
-                "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
+                "I’m passionate about AI Engineering, Automations, Agentic AI and would love to learn more about them.",
+                "Outside of dev work, you'll find me playing games at 2AM, scrolling through social media, or cooking something whether in the kitchen or in my mind 😅",
             ],
         },
     ],
