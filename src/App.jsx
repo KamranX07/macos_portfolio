@@ -1,7 +1,7 @@
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
 
-import { NavBar, Welcome, Dock, Home } from "#components";
+import { NavBar, Welcome, Dock, Home, MobileHome, MobileStatusBar } from "#components";
 import { Terminal, Safari, Resume, Finder, Text, Image, Contact, Photos, Archive } from "#windows";
 
 gsap.registerPlugin(Draggable);
@@ -12,6 +12,7 @@ const App = () => {
       <NavBar />
       <Welcome />
       <Dock />
+      <MobileHome />
 
       <Terminal />
       <Safari />
@@ -23,6 +24,7 @@ const App = () => {
       <Home />
       <Photos />
       <Archive />
+      <MobileStatusBar />
     </main>
   );
 };

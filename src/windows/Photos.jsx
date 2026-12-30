@@ -11,6 +11,7 @@ const Photos = () => {
         <>
             <div id="window-header">
                 <WindowControls target="photos" />
+                <h2 className="mobile-title">Photos</h2>
 
                 <div className="w-full flex justify-end items-center gap-3 text-gray-500">
                     <Mail className="icon" />

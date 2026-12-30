@@ -8,6 +8,7 @@ const Safari = () => {
         <>
             <div id="window-header">
                 <WindowControls target="safari" />
+                <h2 className="mobile-title">Safari</h2>
 
                 <PanelLeft className="ml-10 icon" />
 

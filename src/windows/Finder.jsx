@@ -44,6 +44,7 @@ const Finder = () => {
         <>
             <div id="window-header">
                 <WindowControls target="finder" />
+                <h2 className="mobile-title">{activeLocation.name}</h2>
                 <Search className="icon" />
             </div>
 

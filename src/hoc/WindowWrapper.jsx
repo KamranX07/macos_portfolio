@@ -32,9 +32,26 @@ const WindowWrapper = (Component, windowKey) => {
             const el = ref.current;
             if (!el) return;
 
-            const [instance] = Draggable.create(el, { onPress: () => focusWindow(windowKey) });
+            const mediaQuery = window.matchMedia("(max-width: 767px)");
+            let instance;
 
-            return () => instance.kill();
+            const syncDraggable = () => {
+                if (mediaQuery.matches) {
+                    instance?.kill();
+                    instance = undefined;
+                    return;
+                }
+
+                [instance] = Draggable.create(el, { onPress: () => focusWindow(windowKey) });
+            };
+
+            syncDraggable();
+            mediaQuery.addEventListener("change", syncDraggable);
+
+            return () => {
+                mediaQuery.removeEventListener("change", syncDraggable);
+                instance?.kill();
+            };
         }, []);
 
         useLayoutEffect(() => {
